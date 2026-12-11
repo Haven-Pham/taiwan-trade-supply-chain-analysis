@@ -5,7 +5,7 @@
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-**[Open the live dashboard](https://haven-pham.github.io/taiwan-trade-supply-chain-analysis/)** (English / 繁體中文), which updates when new official data appear.
+**[Open the live dashboard](https://haven-pham.github.io/taiwan-trade-supply-chain-analysis/)** (English / 繁體中文), which updates when new official data appear. · [繁體中文摘要](#繁體中文摘要)
 
 ## Overview
 
