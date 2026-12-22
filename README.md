@@ -1,5 +1,7 @@
 # Taiwan's Export Boom Through a Supply Chain Lens
 
+![Animated illustration: Ports, export products, live dashboard](https://raw.githubusercontent.com/Haven-Pham/Haven-Pham/main/assets/scenes/taiwan-trade-supply-chain-analysis.svg)
+
 [![Reproducibility check](https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis/actions/workflows/ci.yml)
 [![Dashboard](https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis/actions/workflows/dashboard.yml/badge.svg)](https://haven-pham.github.io/taiwan-trade-supply-chain-analysis/)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB)
